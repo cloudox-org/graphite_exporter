@@ -4,8 +4,8 @@
 
 Name: graphite_exporter
 Version: 0.17.0
-Release: 1%{?dist}
-Summary: Server that accepts metrics via the Graphite protocol and exports them as Prometheus metrics.
+Release: 2%{?dist}
+Summary: Prometheus exporter for Graphite metrics
 License: ASL 2.0
 URL:     https://github.com/prometheus/graphite_exporter
 
@@ -56,7 +56,10 @@ exit 0
 %{_unitdir}/%{name}.service
 
 %changelog
-* Thu Aug 06 2026 Ivan Garcia <igarcia@cloudox.org> - 0.17.0
+* Sat Nov 28 2026 Ivan Garcia <igarcia@cloudox.org> - 0.17.0-2
+- Publish RPMs as GitHub release assets instead of copying them over SSH
+- Fix spec typos and normalize summary/changelog
+* Thu Aug 06 2026 Ivan Garcia <igarcia@cloudox.org> - 0.17.0-1
 - Initial packaging for the 0.17.0 branch
-* Wed Apr 08 2026 Ivan Garcia <igarcia@cloudox.org> - 0.16.0
+* Wed Apr 08 2026 Ivan Garcia <igarcia@cloudox.org> - 0.16.0-1
 - Initial packaging for the 0.16.0 branch
